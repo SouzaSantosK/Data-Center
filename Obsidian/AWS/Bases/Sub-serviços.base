@@ -1,0 +1,21 @@
+filters:
+  and:
+    - file.inFolder("AWS/Sub-serviços")
+    - '!file.inFolder("AWS/Sub-serviços/Imagens")'
+properties:
+  note.tags:
+    displayName: Serviço principal
+  note.categoria:
+    displayName: base
+views:
+  - type: cards
+    name: Cards
+    filters:
+      and:
+        - this.file.name == "AWS" || file.hasTag(this.file.name.replace(" ", "_"))
+    order:
+      - file.name
+      - tags
+    image: note.capa
+    cardSize: 300
+    imageAspectRatio: 0.5

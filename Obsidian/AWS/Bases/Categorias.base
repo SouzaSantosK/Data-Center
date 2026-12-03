@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("AWS/Categorias")
+    - '!file.inFolder("AWS/Categorias/Imagens")'
+views:
+  - type: cards
+    name: Cards
+    filters:
+      and:
+        - this.file.name == "AWS" || file.hasTag(this.file.name)
+    image: note.capa
+    cardSize: 300
+    imageAspectRatio: 0.5

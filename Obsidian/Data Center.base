@@ -1,0 +1,9 @@
+filters:
+  and:
+    - aliases == ["Data Center"]
+views:
+  - type: cards
+    name: Cards
+    image: note.capa
+    cardSize: 300
+    imageAspectRatio: 0.5

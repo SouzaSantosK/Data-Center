@@ -1,0 +1,16 @@
+37
+59 
+
+
+Pacotes IPv4 e IPv6
+	o que é o 0x806 type field -> faz parte do cabeçalho dos Frames
+Processo de inicialização equipamentos POST, BOOT, load IOS, ..
+Tipos de memória do sistema, RAM, ROM, NVRAM, flash
+
+Pedir pra IA:
+
+Pedir pra explicar detalhadamente a estrutura dos Quadros L2
+
+Pedir tudo relacionado a Boot, ordem de inicialização, tipos de armazenamento do IOS, onde ficam armazenados cada tipo de arquivo
+
+

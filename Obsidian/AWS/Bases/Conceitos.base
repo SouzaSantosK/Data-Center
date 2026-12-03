@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("AWS/Conceitos")
+    - '!file.inFolder("AWS/Conceitos/Imagens")'
+views:
+  - type: cards
+    name: Visualizaçao padrão
+    order:
+      - file.name
+    cardSize: 300
+    image: note.capa
+    imageAspectRatio: 0.5
